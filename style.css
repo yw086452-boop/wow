@@ -1,0 +1,38 @@
+#bulletin-app {
+	max-width: 640px;
+	margin: 20px auto;
+	font-family: sans-serif;
+}
+
+.logo-box {
+	display: flex;
+	align-items: center;
+	gap: 16px;
+}
+
+#logo {
+	border-radius: 10px;
+	cursor: pointer;
+	transition: transform 0.2s ease;
+}
+
+#logo:hover {
+	transform: scale(1.03);
+}
+
+.logo-hint {
+	color: #666;
+	font-size: 14px;
+}
+
+#title,
+#content {
+	max-width: 100%;
+	box-sizing: border-box;
+}
+
+#btn {
+	margin: 10px 0 16px;
+	padding: 6px 16px;
+	cursor: pointer;
+}
